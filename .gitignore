@@ -1,0 +1,63 @@
+--- Python 相关 ---
+
+pycache/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+--- Node/前端相关 (React) ---
+
+node_modules/
+/build
+/dist
+.eslintcache
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+--- 数据库文件 (切勿上传到 GitHub) ---
+
+包含 data 目录下的 db 以及根目录下的 db
+
+data/.db
+data/.sqlite3
+*.db
+*.sqlite3
+platform.db
+olc_platform.db
+
+--- 自动化产物 (录屏与截图) ---
+
+recordings 目录及其下所有 mp4 文件
+
+recordings/
+*.mp4
+*.png
+*.jpg
+
+--- 日志与临时文件 ---
+
+*.log
+temp/
+tmp/
+
+--- IDE 与系统配置文件 ---
+
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+--- 配置文件 (若有敏感信息) ---
+
+.env 记录了 API Key 等敏感信息，建议本地维护
+
+.env
